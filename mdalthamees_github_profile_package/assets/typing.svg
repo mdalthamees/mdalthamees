@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="72" viewBox="0 0 1000 72" role="img" aria-labelledby="t">
+<title id="t">Data Analyst | Turning Data into Decisions</title>
+<rect width="1000" height="72" rx="12" fill="#0B1024"/>
+<text x="500" y="45" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="600" fill="#67E8F9">
+  <tspan>
+    <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.68;0.78;0.95;1" dur="8s" repeatCount="indefinite"/>
+    Data Analyst  |  Turning Data into Decisions
+  </tspan>
+</text>
+<text x="500" y="45" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="600" fill="#C4B5FD" opacity="0">
+  <tspan>
+    <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.68;0.78;0.95;1" dur="8s" repeatCount="indefinite"/>
+    Python &amp; SQL Developer  •  AI &amp; BI Explorer
+  </tspan>
+</text>
+</svg>
